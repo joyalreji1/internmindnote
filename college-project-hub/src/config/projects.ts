@@ -20,6 +20,10 @@ export interface HubProject {
   };
 }
 
+const interndeskUrl = import.meta.env.VITE_INTERNDESK_URL || 'http://localhost:5173';
+const ktuManagerUrl = import.meta.env.VITE_KTU_MANAGER_URL || 'http://localhost:5174';
+const mindmapAiUrl = import.meta.env.VITE_MINDMAP_AI_URL || 'http://localhost:5175';
+
 export const HUB_PROJECTS: HubProject[] = [
   {
     id: 'interndesk',
@@ -27,8 +31,8 @@ export const HUB_PROJECTS: HubProject[] = [
     tagline: 'Centralized Internship Management Platform',
     description:
       'Our internship management project connecting students, hiring employers, and institutional placement governance with Spring Boot JWT authentication, eligibility screening, and payment workflows.',
-    url: 'http://localhost:5173',
-    portLabel: 'Frontend :5173 · API :8080',
+    url: interndeskUrl,
+    portLabel: import.meta.env.VITE_INTERNDESK_URL ? 'Deployed URL' : 'Frontend :5173 · API :8080',
     techStack: ['React + TypeScript', 'Spring Boot 3.2', 'JWT + H2/MySQL'],
     startupHint:
       'Start Spring Boot backend on :8080 and Vite frontend on :5173 inside INTERNDESK.',
@@ -47,8 +51,8 @@ export const HUB_PROJECTS: HubProject[] = [
     tagline: 'Local-First Academic Companion (S1–S8)',
     description:
       'Independent local-first personal academic companion for APJ Abdul Kalam Technological University (KTU) B.Tech students across S1–S8, featuring Dexie/IndexedDB storage, SGPA/CGPA, attendance, internal marks, and ZIP backups.',
-    url: 'http://localhost:5174',
-    portLabel: 'Frontend :5174 (Local-First)',
+    url: ktuManagerUrl,
+    portLabel: import.meta.env.VITE_KTU_MANAGER_URL ? 'Deployed URL' : 'Frontend :5174 (Local-First)',
     techStack: ['React + TypeScript', 'Dexie / IndexedDB', 'PWA + Recharts'],
     startupHint:
       'Run `npx vite --port 5174 --strictPort` inside ktu-student-manager.',
@@ -67,8 +71,8 @@ export const HUB_PROJECTS: HubProject[] = [
     tagline: 'Study Smart. Understand Faster. Score Better.',
     description:
       'AI-powered educational study platform for KTU students combining syllabus PDFs, study notes, YouTube lectures, and PYQs into 3-mode notes, explainable topic ranking, an Exam Heatmap, and grounded RAG Q&A.',
-    url: 'http://localhost:5175',
-    portLabel: 'Frontend :5175 · API :8000',
+    url: mindmapAiUrl,
+    portLabel: import.meta.env.VITE_MINDMAP_AI_URL ? 'Deployed URL' : 'Frontend :5175 · API :8000',
     techStack: ['React + TypeScript', 'FastAPI + SQLAlchemy', 'RAG + Recharts'],
     startupHint:
       'Start FastAPI backend on :8000 and Vite frontend on :5175 inside ktu-mindmap-ai.',

@@ -1,0 +1,10 @@
+{
+  "buildCommand": "cd college-project-hub && npm install && npm run build",
+  "outputDirectory": "college-project-hub/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
