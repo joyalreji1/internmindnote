@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+dist/
+target/
+__pycache__/
+.pytest_cache/
+*.db
+*.sqlite
+*.log
+.env
+backend/uploads/
+uploads/
+.DS_Store
+Thumbs.db

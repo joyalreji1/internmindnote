@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* Signature Mindmap Studio dot-grid canvas */
+.mindmap-grid {
+  background-image: radial-gradient(rgba(20, 184, 166, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.studio-card {
+  @apply rounded-2xl border border-teal-500/15 bg-obsidian-900/80 backdrop-blur-md shadow-[0_8px_32px_rgba(0,0,0,0.28)];
+}
+
+.studio-card-hover {
+  @apply transition-all duration-200 hover:border-teal-400/35 hover:shadow-[0_12px_36px_rgba(20,184,166,0.12)];
+}
+
+.studio-input {
+  @apply w-full rounded-xl border border-slate-700/80 bg-obsidian-950/90 px-3.5 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-500/25;
+}
+
+.studio-select {
+  @apply w-full rounded-xl border border-slate-700/80 bg-obsidian-950/90 px-3.5 py-2 text-sm text-slate-100 focus:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-500/25;
+}
